@@ -1,0 +1,2 @@
+# MLOps Bootcamp - MLflow Training Repository
+## This repository contains the code and materials for the MLOps Bootcamp training on MLflow. The training covers various aspects of using MLflow for managing the machine learning lifecycle, including experiment tracking, model registry, and deployment. The code is organized into different sections based on the topics covered in the training.
